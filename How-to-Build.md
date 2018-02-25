@@ -1,0 +1,8 @@
+By Using Ubuntu 16.04
+
+sudo apt-get install -y build-essential libtool autotools-dev autoconf pkg-config libssl-dev libboost-all-dev
+sudo add-apt-repository ppa:bitcoin/bitcoin
+sudo apt-get update
+sudo apt-get install -y libminiupnpc-dev libdb4.8++-dev libdb4.8-dev
+
+ 
