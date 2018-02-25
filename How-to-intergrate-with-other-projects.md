@@ -1,4 +1,4 @@
-These are the identity of the D7ucoins
+These are the identity of the D7ucoins.
 Just change the libs from others bitcoin projects to the following settings.  
 ```
 pchMessageStart[0] = 0xbd;
