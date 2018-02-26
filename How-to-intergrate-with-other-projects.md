@@ -12,3 +12,6 @@ base58Prefixes[SECRET_KEY] =     list_of(222);
 base58Prefixes[EXT_PUBLIC_KEY] = list_of(0x04)(0x88)(0xA3)(0xC3);
 base58Prefixes[EXT_SECRET_KEY] = list_of(0x04)(0x88)(0x8B)(0x16);
 ```
+
+For RPC
+https://en.bitcoin.it/wiki/API_reference_(JSON-RPC)
